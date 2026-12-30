@@ -201,8 +201,8 @@ in the outbox.
 ## Stale numbers
 
 All headline metrics come from `/api/performance`. The figures below are still
-written into the frontend; each was checked against `AUDIT_REPORT.md` and is
-current:
+written into the frontend; each was checked against the notebook and backtest
+outputs and is current:
 
 | Figure | File | Value |
 |---|---|---|

@@ -13,7 +13,7 @@ Severity follows the Layer 4 confidence boundary. Two tiers (LAYER 5 WATCH TIER)
                       a rule only when it already triggered at a quantified hop
                       upstream in the same chain.
 POSSIBLE and MONITOR were merged into WATCH after the backtest showed their
-observed breach rates could not be told apart (AUDIT_REPORT.md, LAYER 5 WATCH TIER).
+observed breach rates could not be told apart on validation or test dates.
 """
 from __future__ import annotations
 

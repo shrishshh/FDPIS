@@ -32,8 +32,8 @@ One late aircraft is never one late flight. FDPIS works in layers:
 
 ## Results (held-out test split)
 
-All figures are from [`AUDIT_REPORT.md`](AUDIT_REPORT.md), which also covers the
-limitations.
+All figures are produced by the notebooks and by `python -m api.layer5.backtest`;
+the web app's Performance page shows them with their limitations.
 
 | Layer | Metric | Value |
 |---|---|---|
@@ -50,7 +50,6 @@ limitations.
 | `api/` | FastAPI model server and the Layer 5 rule engine (`api/layer5/`, rules in `api/layer5/rules/*.json`) |
 | `fdpis-web/` | Next.js 14 frontend |
 | `deploy/` | Deployment: slim serving build, Dockerfiles, parity and verification tools ([`deploy/README.md`](deploy/README.md)) |
-| `AUDIT_REPORT.md` | Every reported number and how it was produced |
 
 `data/` and `results/` are produced by the notebooks and are not committed.
 The deployment's slim artifacts in `deploy/backend/artifacts/` are committed.

@@ -27,7 +27,7 @@ import { SEVERITY_STYLES, formatClock } from "@/lib/format";
  * produced 42.33 min passed on, not 45-19=26). Printing "45 - 19 = 42.33"
  * would be a false equation sitting in the UI in tabular numerals, which is
  * exactly the kind of invented/inconsistent figure this project has spent
- * several review passes eliminating elsewhere (see AUDIT_REPORT.md).
+ * several review passes eliminating elsewhere.
  *
  * So the edge shows the three real numbers - inbound, slack, passed-on - but
  * connects the last one with an arrow ("->"), not an equals sign, and the

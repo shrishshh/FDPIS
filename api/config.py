@@ -23,7 +23,8 @@ CASCADE_CHAINS_PARQUET = LAYER4_DIR / "cascade_chains_integrated.parquet"
 
 # ------------------------------------------------------------- layer 3 ----
 # Feature groups exactly as notebook 2 defines them, minus D_encodings which was
-# removed from production (see AUDIT_REPORT.md "PRODUCTION: ENCODINGS REMOVED").
+# removed from production: the eight target encodings lowered AUC and duplicated
+# signal the raw categoricals already carry.
 # Order matters: XGBoost matched the training column order.
 LAYER3_GROUPS = {
     "A_schedule": ["CRS_DEP_TIME", "CRS_ARR_TIME", "DEP_HOUR", "ARR_HOUR",
